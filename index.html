@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ar">
+
+<head>
+    <meta charset="UTF-8">
+    <title>X O Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- اختيار نمط اللعب -->
+    <div id="modeScreen" class="screen">
+        <h1>🎮 X 🌛 Game</h1>
+        <button onclick="setMode('ai')">🤖 ضد الذكاء الاصطناعي</button>
+        <button onclick="setMode('friend')">👥 ضد صديقك</button>
+    </div>
+
+    <!-- اللعبة -->
+    <div id="gameScreen" class="hidden">
+        <h1>Tic Tac Toe</h1>
+        <p id="status">دور اللاعب X</p>
+        <div class="board" id="board"></div>
+        <button onclick="restartGame()">إعادة اللعب</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+* {
+    font-family: 'Segoe UI', sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1e2f, #2a2a40);
+    color: white;
+    text-align: center;
+    margin-top: 40px;
+}
+
+button {
+    padding: 12px 30px;
+    margin: 10px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    background: #00f2ff;
+    color: black;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00f2ff;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    gap: 10px;
+    justify-content: center;
+    margin: 30px auto;
+}
+
+.cell {
+    width: 120px;
+    height: 120px;
+    background: #111;
+    border-radius: 15px;
+    font-size: 3rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.cell:hover {
+    background: #181818;
+    transform: scale(1.05);
+}
+
+.cell.X {
+    color: #00f2ff;
+    text-shadow: 0 0 15px #00f2ff;
+}
+
+.cell.O {
+    color: #ff4b5c;
+    text-shadow: 0 0 15px #ff4b5c;
+}
+
+.winner {
+    background: #00ff8840;
+}
+
+.hidden {
+    display: none;
+}
